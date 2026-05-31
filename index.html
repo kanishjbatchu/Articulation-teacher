@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Articulation Teacher</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>Articulation Teacher</h1>
+            <p>Master your English pronunciation</p>
+        </header>
+
+        <div class="main-card glass-panel">
+            <div class="search-box">
+                <input type="text" id="word-input" placeholder="Type an English word..." autocomplete="off">
+                <button id="search-btn"><i class="material-icons">search</i></button>
+            </div>
+            <div id="error-message" class="error-message hidden"></div>
+            
+            <div id="result-container" class="result-container hidden">
+                <div class="word-header">
+                    <h2 id="result-word">word</h2>
+                    <button id="play-audio-btn" class="audio-btn" title="Play Pronunciation"><i class="material-icons">volume_up</i></button>
+                </div>
+                <div class="pronunciation-box">
+                    <span class="label">Pronunciation:</span>
+                    <span id="result-pronunciation" class="pronunciation-text"></span>
+                    <div class="speed-control">
+                        <label for="speed-slider" class="speed-label">Speed: <span id="speed-value">1.0x</span></label>
+                        <input type="range" id="speed-slider" min="0.5" max="2.0" step="0.1" value="1.0">
+                    </div>
+                </div>
+                <div id="definitions-container" class="definitions-container">
+                    <!-- Definitions will be injected here -->
+                </div>
+            </div>
+            
+            <div id="loading" class="loading hidden">
+                <div class="spinner"></div>
+                <p>Searching dictionary...</p>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
